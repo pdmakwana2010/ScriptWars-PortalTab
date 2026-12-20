@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortalTab — Cross-Window Asteroid Physics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" aria-label="PortalTab Physics Sandbox">
+    <canvas id="physics-canvas" aria-label="Interactive physics canvas. Click and drag to launch the molten asteroid."></canvas>
+
+    <!-- Active Portal Edge Glow Indicators -->
+    <div id="portal-left" class="portal-edge portal-edge--left" aria-hidden="true"></div>
+    <div id="portal-right" class="portal-edge portal-edge--right" aria-hidden="true"></div>
+
+    <!-- Compact HUD -->
+    <header class="hud" role="region" aria-label="Window status and controls">
+      <div class="hud__row">
+        <div class="hud__brand">
+          <span class="hud__logo" aria-hidden="true">▣</span>
+          <span class="hud__title">PORTAL_TAB</span>
+          <span id="window-id-badge" class="badge badge--id" title="Current Window ID">WIN-----</span>
+        </div>
+
+        <div class="hud__status" aria-live="polite">
+          <span id="status-dot" class="status-dot status-dot--solo" aria-hidden="true"></span>
+          <span id="status-text">Solo Mode (0 Peers)</span>
+        </div>
+      </div>
+
+      <div class="hud__row hud__row--controls">
+        <div class="hud__meta" id="bounds-readout" aria-label="Window screen coordinates">
+          X: 0 · Y: 0 · 0×0
+        </div>
+
+        <div class="hud__actions">
+          <button id="btn-spawn" class="btn btn--primary" type="button" title="Reset or spawn asteroid (Shortcut: R)">
+            Reset / Spawn Ball
+          </button>
+          <button id="btn-impulse" class="btn btn--ghost" type="button" title="Launch asteroid with random impulse (Shortcut: Space)">
+            Launch
+          </button>
+        </div>
+      </div>
+
+      <div class="hud__footer">
+        <span class="hud__hint">
+          Drag to flick · <kbd>R</kbd> Reset · <kbd>Space</kbd> Impulse
+        </span>
+        <span id="portal-readout" class="badge badge--portal">Portals: None</span>
+      </div>
+    </header>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
