@@ -34,7 +34,7 @@ A pure Vanilla HTML5, CSS3, and ES6 JavaScript cross-window physics sandbox wher
 ![PortalTab Demo](./demo.gif)
 
 # Live Demo on Vercel:
-![PortalTab Vercel Demo](https://scriptwars-portaltab.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-ff5e1a?style=for-the-badge&logo=vercel)](https://scriptwars-portaltab.vercel.app)
 
 ---
 
